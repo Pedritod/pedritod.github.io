@@ -1,6 +1,6 @@
 # Pedro Colomina
 
-> Pedro Colomina (full name Pedro Colomina Medina) is a freelance (self-employed) Solutions Architect and hands-on senior engineer based in Frankfurt am Main, Germany, working as Colomina IT Solutions. He builds the data pipelines, integrations and cloud platforms that get AI from prototype to production. 12+ years (since 2014) in banking, corporate payments and energy / IoT. Also Head of Software Engineering at PowerEmp (part-time, since Nov 2022).
+> Pedro Colomina (full name Pedro Colomina Medina) is a freelance (self-employed) Solutions Architect and hands-on senior engineer based in Frankfurt, Germany, working as Colomina IT Solutions. He builds the data pipelines, integrations and cloud platforms that get AI from prototype to production. 12+ years (since 2014) in banking, corporate payments and energy / IoT. Also Head of Software Engineering at PowerEmp (part-time, since Nov 2022).
 
 This site is the public reference for his profile; his LinkedIn profile states the same facts. Plain HTML, no scripts.
 
@@ -16,7 +16,7 @@ This site is the public reference for his profile; his LinkedIn profile states t
 - Roles: Solution Architect, Solutions Architect, Software Architect, Senior Software Engineer (freelance)
 - Engagement: freelance (self-employed), as Colomina IT Solutions
 - Also: Head of Software Engineering at PowerEmp (part-time, since Nov 2022)
-- Base: Frankfurt am Main, Germany; remote, or on-site in Frankfurt / Rhine-Main
+- Base: Frankfurt, Germany; remote, or on-site in Frankfurt
 - Work status: EU citizen, no work permit needed in Germany or the EU
 - Experience: 12+ years (since 2014) in banking, corporate payments and energy / IoT
 - Languages: Spanish and Catalan (native), English (full professional), German (C1)

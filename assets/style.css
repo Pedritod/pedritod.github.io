@@ -52,7 +52,25 @@ a:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; border-ra
   font-size: 0.9rem;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
-.topbar .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1.5rem; padding-top: 0.7rem; padding-bottom: 0.7rem; }
+.topbar .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.5rem; padding-top: 0.7rem; padding-bottom: 0.7rem; }
+.topbar nav { margin-left: auto; }
+/* Language switch: separate from the section links, far right after a thin divider */
+.lang-switch {
+  display: inline-flex; align-items: center; justify-content: center;
+  margin-left: 0.25rem;
+  padding: 0.15rem 0.6rem;
+  font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em;
+  color: var(--teal); text-decoration: none;
+  border: 1px solid rgba(63, 208, 192, 0.6); border-radius: 999px;
+  position: relative;
+}
+.lang-switch::before { /* thin vertical divider */
+  content: ""; position: absolute; left: -1.1rem; top: 50%;
+  width: 1px; height: 1.3rem; transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.2);
+}
+.lang-switch:hover { background: rgba(63, 208, 192, 0.12); color: var(--on-navy); }
+.lang-switch:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
 .brand { color: var(--on-navy); font-weight: 600; letter-spacing: 0.04em; text-decoration: none; }
 .brand span { color: var(--teal); }
 .topbar nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem; }
@@ -228,7 +246,11 @@ p { margin: 0 0 1rem; }
   .facts { grid-template-columns: 1fr; }
   .facts dt { padding-bottom: 0; border-bottom: 0; }
   .facts dd { padding-top: 0.15rem; }
-  .topbar .wrap { justify-content: flex-start; }
+  .topbar .wrap { display: grid; grid-template-columns: 1fr auto; gap: 0.45rem 1rem; }
+  .topbar .brand { grid-column: 1; grid-row: 1; }
+  .topbar .lang-switch { grid-column: 2; grid-row: 1; margin-left: 0; }
+  .topbar .lang-switch::before { left: -0.6rem; }
+  .topbar nav { grid-column: 1 / -1; grid-row: 2; margin-left: 0; }
   .plain li { flex-direction: column; gap: 0; }
 }
 
@@ -323,4 +345,5 @@ body.cv { background: #e9edf1; font-size: 9.6pt; line-height: 1.42; }
   .cv-head .role { color: var(--teal-ink); }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
-.job .context { margin: 0 0 0.5rem; font-style: italic; color: var(--ink); }
+.job .context, .job .lead-in { margin: 0 0 0.6rem; color: var(--ink); }
+.cv-job .lead-in { margin: 0 0 0.8mm; }
