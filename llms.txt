@@ -1,0 +1,40 @@
+# Pedro Colomina
+
+> Pedro Colomina (full name Pedro Colomina Medina) is a freelance (self-employed) Solutions Architect and hands-on senior engineer based in Frankfurt am Main, Germany, working as Colomina IT Solutions. He builds the data pipelines, integrations and cloud platforms that get AI from prototype to production. 12+ years (since 2014) in banking, corporate payments and energy / IoT. Also Head of Software Engineering at PowerEmp (part-time, since Nov 2022).
+
+This site is the public reference for his profile; his LinkedIn profile states the same facts. Plain HTML, no scripts.
+
+## Profile
+
+- [Website (English)](https://pedritod.github.io/): focus areas, how he works, full experience with dates and tech, skills, certifications, languages, education, key facts
+- [Website (Deutsch)](https://pedritod.github.io/de/): the same content in German
+- [CV (PDF, English, 2 pages)](https://pedritod.github.io/cv.pdf): printable CV with the same facts
+- [CV (HTML)](https://pedritod.github.io/cv.html): source of the PDF, easier to parse
+
+## Key facts
+
+- Roles: Solution Architect, Solutions Architect, Software Architect, Senior Software Engineer (freelance)
+- Engagement: freelance (self-employed), as Colomina IT Solutions
+- Also: Head of Software Engineering at PowerEmp (part-time, since Nov 2022)
+- Base: Frankfurt am Main, Germany; remote, or on-site in Frankfurt / Rhine-Main
+- Work status: EU citizen, no work permit needed in Germany or the EU
+- Experience: 12+ years (since 2014) in banking, corporate payments and energy / IoT
+- Languages: Spanish and Catalan (native), English (full professional), German (C1)
+- Cloud: Microsoft Azure (since 2018), Google Cloud (since 2022); Kubernetes, Docker
+- Backend and messaging: Java, Kotlin, Spring Boot, Apache Kafka, Azure Service Bus, REST / OpenAPI
+- Data and ML: BigQuery, Google Pub/Sub, PostgreSQL, InfluxDB, TensorFlow Lite
+- AI tools in daily development work: Claude Code, GitHub Copilot, ChatGPT
+- Certifications: iSAQB CPSA-F (2018), CKAD (2023), AWS Certified Developer – Associate (2019), Spring Professional (2017), SAFe 4 Advanced Scrum Master (2018), PSM I (2017), PSD I (2016), Oracle Certified Associate Java SE 8
+- How he works: architecture first, hands-on in the code, test-driven (TDD), contract-first APIs and events, in Scrum teams; takes ownership from architecture to stable operation
+- Project enquiries: pedrocolomina@outlook.com
+
+## Contact
+
+- [LinkedIn: Pedro Colomina](https://www.linkedin.com/in/pedrocolomina)
+- [Email: pedrocolomina@outlook.com](mailto:pedrocolomina@outlook.com)
+
+## Optional
+
+- [GitHub: pedritod](https://github.com/pedritod)
+- [Impressum (German legal notice)](https://pedritod.github.io/impressum.html)
+- [Datenschutzerklärung (privacy policy, German)](https://pedritod.github.io/datenschutz.html)
