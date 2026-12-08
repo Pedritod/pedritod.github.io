@@ -8,7 +8,7 @@ This site is the public reference for his profile; his LinkedIn profile states t
 
 - [Website (English)](https://pedritod.github.io/): focus areas, how he works, full experience with dates and tech, skills, certifications, languages, education, key facts
 - [Website (Deutsch)](https://pedritod.github.io/de/): the same content in German
-- [Website (Español)](https://pedritod.github.io/es/): a separate page for small and mid-sized companies in León and Castilla y León (Spain): he takes repetitive office work off their hands without changing their software (site visits, written report with a fixed price, monthly fee without lock-in)
+- [Website (Español)](https://pedritod.github.io/es/): the same content in Spanish
 - [CV (PDF, English, 2 pages)](https://pedritod.github.io/cv.pdf): printable CV with the same facts
 - [CV (HTML)](https://pedritod.github.io/cv.html): source of the PDF, easier to parse
 
@@ -17,7 +17,7 @@ This site is the public reference for his profile; his LinkedIn profile states t
 - Roles: Solution Architect, Solutions Architect, Software Architect, Senior Software Engineer (freelance)
 - Engagement: freelance (self-employed), as Colomina IT Solutions
 - Also: Head of Software Engineering at PowerEmp (part-time, since Nov 2022)
-- Base: Frankfurt, Germany; remote, or on-site in Frankfurt. Also has a home in León, Spain, and visits companies across Castilla y León
+- Base: Frankfurt, Germany; remote, or on-site in Frankfurt
 - Work status: EU citizen, no work permit needed in Germany or the EU
 - Experience: 12+ years (since 2014) in banking, corporate payments and energy / IoT
 - Languages: Spanish and Catalan (native), English (full professional), German (C1)
@@ -39,5 +39,5 @@ This site is the public reference for his profile; his LinkedIn profile states t
 - [GitHub: pedritod](https://github.com/pedritod)
 - [Impressum (German legal notice)](https://pedritod.github.io/impressum.html)
 - [Datenschutzerklärung (privacy policy, German)](https://pedritod.github.io/datenschutz.html)
-- [Aviso legal (legal notice, Spanish)](https://pedritod.github.io/es/aviso-legal.html)
-- [Política de privacidad (privacy policy, Spanish)](https://pedritod.github.io/es/privacidad.html)
+- [Aviso legal (Spanish translation of the Impressum)](https://pedritod.github.io/es/aviso-legal.html)
+- [Política de privacidad (Spanish translation of the Datenschutzerklärung)](https://pedritod.github.io/es/privacidad.html)
