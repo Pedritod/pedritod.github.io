@@ -2,16 +2,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://pedritod.github.io/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://pedritod.github.io/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://pedritod.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pedritod.github.io/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pedritod.github.io/"/>
   </url>
   <url>
     <loc>https://pedritod.github.io/de/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://pedritod.github.io/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://pedritod.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pedritod.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pedritod.github.io/"/>
+  </url>
+  <url>
+    <loc>https://pedritod.github.io/es/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pedritod.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pedritod.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pedritod.github.io/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pedritod.github.io/"/>
   </url>
   <url>
@@ -24,10 +34,26 @@
   </url>
   <url>
     <loc>https://pedritod.github.io/impressum.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pedritod.github.io/impressum.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pedritod.github.io/es/aviso-legal.html"/>
+  </url>
+  <url>
+    <loc>https://pedritod.github.io/es/aviso-legal.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pedritod.github.io/impressum.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pedritod.github.io/es/aviso-legal.html"/>
   </url>
   <url>
     <loc>https://pedritod.github.io/datenschutz.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pedritod.github.io/datenschutz.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pedritod.github.io/es/privacidad.html"/>
+  </url>
+  <url>
+    <loc>https://pedritod.github.io/es/privacidad.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pedritod.github.io/datenschutz.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pedritod.github.io/es/privacidad.html"/>
   </url>
 </urlset>
